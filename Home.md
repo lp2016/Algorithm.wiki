@@ -12,7 +12,7 @@
 所以返回 [0, 1]
 ##解题思想
  1. 首先想到是依次任意计算两个数的和然后与target比较，但是这样的时间复杂度会达到O(n)，未通过最后一个测试用例。代码如下:
- class Solution:
+            *class Solution:
     def twoSum(self, nums, target):
         """
         :type nums: List[int]
@@ -26,20 +26,5 @@
                     result.append(i)
                     result.append(j)
                     return result
-`class Solution:
-    def twoSum(self, nums, target):
-        """
-        :type nums: List[int]
-        :type target: int
-        :rtype: List[int]
-        """
-        result=[]
-        for i in range(0,len(nums)):
-            for j in range(i+1,len(nums)):
-                if nums[i]+nums[j] == target:
-                    result.append(i)
-                    result.append(j)
-                    return result
-`
 
 
